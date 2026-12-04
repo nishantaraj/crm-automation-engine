@@ -1,0 +1,13 @@
+{
+  "name": "crm-automation-engine",
+  "version": "1.0.0",
+  "description": "Original, tested building blocks for a CRM that sends on its own: a windowed reminder schedule, send guards, kill switches, a circuit breaker, run leases, a stage machine and frozen attribution.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "test": "node --experimental-strip-types --test \"Tests/*.test.ts\"",
+    "demo": "node --experimental-strip-types Src/demo.ts"
+  },
+  "keywords": ["crm", "automation", "idempotency", "circuit-breaker", "attribution", "typescript"]
+}
